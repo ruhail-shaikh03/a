@@ -8,29 +8,24 @@ const config: Config = {
   ],
   theme: {
     extend: {
-      colors: {
-        // Our "Digital Love Letter" Palette
-        'midnight-haze': '#1e0b36', // Deep, saturated violet shadow
-        'violet-dream': '#6D28D9',  // Structural richness
-        'lilac-glow': '#C084FC',    // Magical highlights
-        'petal-pink': '#FBCFE8',    // Intimacy and softness
-        'misty-rose': '#F5D0FE',    // Atmospheric accents
-      },
       fontFamily: {
-        // Matching the variables we set in layout.tsx
-        serif: ['var(--font-serif)', 'serif'],
-        sans: ['var(--font-sans)', 'sans-serif'],
+        // New Elegant Fonts
+        serif: ['"Playfair Display"', 'serif'],
+        sans: ['"Montserrat"', 'sans-serif'],
+        mono: ['"Roboto Mono"', 'monospace'], // Keep mono for technical details
       },
-      animation: {
-        'spin-slow': 'spin 8s linear infinite',
-        'pulse-soft': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+      colors: {
+        midnight: {
+          950: "#050212",
+          900: "#0D0225",
+          800: "#140017",
+        },
+        // ... keep your other colors
+        'lilac-glow': '#a855f7', // Example, make sure you have your colors defined
       },
-      backgroundImage: {
-        'nebula-gradient': 'radial-gradient(circle at center, var(--tw-gradient-stops))',
-      },
+      // ... rest of your theme config
     },
   },
   plugins: [],
 };
-
 export default config;
